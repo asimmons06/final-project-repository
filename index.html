@@ -1,0 +1,56 @@
+<index.html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <title>shooting star</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+  </head>
+
+  <body>
+
+
+    <nav>
+      <a id="first-link" href="shop.html">Home</a>
+      <a id="second-link" href="about.html">About</a>
+      <a id="third-link" href="cart.html">Cart</a>
+
+    </nav>
+
+
+    <div class="photo-grid-container">
+
+    </div>
+  </body>
+
+  </html>
+  <style>
+    grid-layout {
+      display: grid;
+    }
+
+    .item-a {
+      grid-area: header;
+    }
+
+    .item-b {
+      grid-area: main;
+    }
+
+    .item-c {
+      grid-area: sidebar;
+    }
+
+    .item-d {
+      grid-area: footer;
+    }
+
+    .photo-grid-container {
+      display: grid;
+      grid-template-columns: 50px 50px 50px 50px;
+      grid-template-rows: auto;
+      grid-template-areas:
+      ""
+
+    }
+  </style>
