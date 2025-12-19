@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <title>shooting star</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+
+<div class="header">
+    <nav>
+      <a id="first-link" href="shop.html">Home</a>
+      <a id="second-link" href="about.html">About</a>
+      <a id="third-link" href="cart.html">Cart</a>
+    </nav>
+
+    <h1>American Princess</h1>
+</div>
+
+<div class="items-section">
+    <div class="item">
+        <img src="purple-eyemask.png" alt="a purple eye mask"/>
+        <p>"I'm UR Dream GRL" sleep mask</p>
+        <a href="cart.html">Add to Cart</a>
+    </div>
+
+    <div class="item">
+        <img src="blue-eyemask.png" alt="a blue eye mask"/>
+        <p>"In UR Dream$" sleep mask</p>
+        <a href="cart.html">Add to Cart</a>
+    </div>
+
+    <div class="item">
+        <img src="setting-spray.png" alt="a pink setting spray"/>
+        <p>"One Size Travel Spray"</p>
+        <a href="cart.html">Add to Cart</a>
+    </div>
+
+    <div class="item">
+        <img src="lighter.png" alt="a lighter"/>
+        <p>"I'm UR Dream GRL" sleep mask</p>
+        <a href="cart.html">Add to Cart</a>
+    </div>
+
+    
+
+</div>
+
+
+<!-- DONT EDIT THIS -->
+    <script type="text/javascript" src="js/jquery.1.11.1.js"></script>
+    <script src="sparkle.js"></script> 
+<!-- DONT EDIT THIS -->
+ 
+  </body>
+
+  <style>
+
+    .items-section{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        margin-top: 80px;
+        gap: 50px;
+        width: 80%;
+        margin-left: 10%;
+        margin-right: 10%;
+        margin-bottom: 40px;
+    }
+
+    /* We're selecting the <body> html tag.  */
+    body {
+        background-color: #EDAED0;
+    }
+
+    nav{
+        display: flex;
+        flex-direction: column;
+        max-width: 150px;
+    }
+
+    img{
+        width: 35%;
+    }
+
+    p, a{
+        font-family: 'Inter', sans-serif;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    h1
+    {
+        display: block;
+        text-align: center;
+        margin: auto;
+        width: 100%;
+        margin-top: -63px;
+        font-family: 'Inter', sans-serif;
+        font-size: 24px;
+    }
+
+    nav a, a{
+        font-family: 'Inter', sans-serif;
+        font-size: 18px;
+        color: black;
+        font-weight: bold;
+        margin: 5px;
+    }
+
+    .item{
+        text-align: center;
+    }
+
+  </style>
+
+  
+  </html>
